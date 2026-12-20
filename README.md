@@ -1,6 +1,6 @@
 # k-science-roots
 
-K1623 · 标量求根 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1623 · 标量求根 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 三次多项式标量求根器（二分-试位混合区间收敛），检验异号区间括号条件与迭代上限。
 
@@ -11,7 +11,7 @@ K1623 · 标量求根 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import science_roots;`：
 
 ```sh
-k add kense-labs/k-science-roots --version "^0.1.0"
+k add kense-labs/k-science-roots --version "^0.1.1"
 k lock
 k audit
 ```
