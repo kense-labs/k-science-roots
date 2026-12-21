@@ -12,14 +12,14 @@ struct RootResult {
     iters:    i64  = 0,
 }
 
-fn roots_diagnostic(rc: i64) -> const u8[:] {
+inline fn roots_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid bracket or tolerance"; }
     if rc == 2 { return "root not bracketed"; }
     return "maximum iterations exceeded";
 }
 
-fn find_root(a: f64, b: f64, c: f64, d: f64, lo: f64, hi: f64, tol: f64, max_iter: i64) -> RootResult {
+inline fn find_root(a: f64, b: f64, c: f64, d: f64, lo: f64, hi: f64, tol: f64, max_iter: i64) -> RootResult {
     if lo >= hi || tol <= 0.0 || max_iter < 1 {
         return RootResult { ok: false, rc: 1, .. };
     }
